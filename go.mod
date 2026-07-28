@@ -3,9 +3,9 @@ module github.com/farrokhi/dnsrtt
 go 1.26.5
 
 require (
-	github.com/AdguardTeam/dnsproxy v0.83.0
+	github.com/AdguardTeam/dnsproxy v0.83.1
 	github.com/miekg/dns v1.1.72
-	github.com/quic-go/quic-go v0.60.0
+	github.com/quic-go/quic-go v0.61.0
 	github.com/spf13/cobra v1.10.2
 )
 
